@@ -1,101 +1,133 @@
-# Simulador de um Sistema Operacional
+<h1 align="center"> Operating System Simulator </h1>
 
-Este projeto é um **simulador de gerenciamento de processos** desenvolvido em C# com WPF, que permite visualizar o comportamento de processos e threads utilizando três tipos de escalonamento: **FCFS, SJF e Round Robin**.  
+<p align="center">
+  A <strong>process management simulator</strong> developed in C# with WPF that visualizes the behavior of processes and threads using three scheduling algorithms: <strong>FCFS, SJF, and Round Robin</strong>.
+</p>
 
-⚠️ **Importante:** Este simulador **não envolve entrada ou saída real de dados** (I/O) e serve apenas para fins educativos, simulando a execução dos processos e a alocação de memória.
+<p align="center">
+  <a href="README.pt-BR.md">🇧🇷 Read in Portuguese</a>
+</p>
+
+> ⚠️ **Important:** This simulator **does not involve real data input/output (I/O)** and is strictly for educational purposes, simulating process execution and memory allocation.
 
 ---
 
-## Estrutura do projeto
+## Project Structure
 
-O projeto está organizado em três módulos principais:
+The project is organized into three main modules:
 
 - **SimuladorInterface (WPF):**  
-  Interface gráfica que permite interação com o usuário por meio de botões, menus e formulários.  
+  Graphical user interface allowing user interaction via buttons, menus, and forms.
 
 - **SimuladorLogica (Class Library):**  
-  Contém toda a lógica de negócio do sistema, como modelos de processos, algoritmos de escalonamento e gerenciamento de memória.  
+  Contains all the core business logic, including process models, scheduling algorithms, and memory management.
 
-- **SimuladorSO (Solução):**  
-  Projeto principal que organiza os dois módulos acima e integra a interface com a lógica.
+- **SimuladorSO (Solution):**  
+  Main solution that organizes the two modules above and integrates the interface with the logic.
 
 ---
 
-## Funcionalidades
+## Features
 
-O simulador permite:
+The simulator allows you to:
 
-1. **Visualizar processos e threads:**  
-   Carregar e exibir processos a partir de arquivos de texto simulados.
+1. **View processes and threads:**  
+   Load and display processes from simulated text files.
 
-2. **Adicionar e remover processos:**  
-   Inserir novos processos com ID, thread, tempo de execução, endereço de memória e prioridade, ou remover processos existentes.
+2. **Add and remove processes:**  
+   Insert new processes with ID, thread, execution time, memory address, and priority, or remove existing ones.
 
-3. **Executar escalonadores:**  
-   Simular a execução de processos utilizando:
+3. **Run scheduling algorithms:**  
+   Simulate process execution using:
    - **FCFS (First Come, First Served)**
    - **SJF (Shortest Job First)**
-   - **Round Robin (RR) com Quantum configurável**
+   - **Round Robin (RR) with configurable Quantum**
 
-4. **Visualizar alocação de memória e tempo de execução total:**  
-   Mostrar como os processos foram alocados na memória e o tempo total de execução simulado.
+4. **View memory allocation and total execution time:**  
+   Display how processes were allocated in memory and the total simulated execution time.
 
 ---
-## Demonstração em GIFs 🎥
 
-### ▶️ Adicionando um processo
+## GIF Demonstrations
+
+### ▶️ Adding a process
 ![addProcesso](ImagensSimulador/addProcesso.gif)
 
-### ▶️ Removendo um processo
+### ▶️ Removing a process
 ![removeProcesso](ImagensSimulador/removeProcesso.gif)
 
-### ▶️ Execução dos algoritmos de escalonamento
+### ▶️ Running the scheduling algorithms
 ![escalonamento](ImagensSimulador/escalonamento.gif)
 
-### ▶️ Memória e tempo de execução finais
+### ▶️ Final memory allocation and execution time
 ![memoriaTempo](ImagensSimulador/memoriaTempo.gif)
 
 ---
 
-## Legendas das imagens
+## Screenshots
 
-### 1️⃣ Interface visual do simulador ao compilar
+### 1️⃣ Simulator UI upon build
 ![1](ImagensSimulador/1.png)
 
-### 2️⃣ Visualizando os processos e threads que estão no arquivo de texto
+### 2️⃣ Viewing processes and threads from the text file
 ![2](ImagensSimulador/2.png)
 
-### 3️⃣ Inserindo um novo processo
+### 3️⃣ Inserting a new process
 ![3](ImagensSimulador/3.png)
 
-### 4️⃣ Removendo um processo e atualizando a lista
+### 4️⃣ Removing a process and updating the list
 ![4](ImagensSimulador/4.png)
 
-### 5️⃣ Execução do escalonador FCFS
+### 5️⃣ FCFS scheduler execution
 ![5](ImagensSimulador/5.png)
 
-### 6️⃣ Execução do escalonador SJF
+### 6️⃣ SJF scheduler execution
 ![6](ImagensSimulador/6.png)
 
-### 7️⃣ Execução do escalonador RR com Quantum = 3
+### 7️⃣ Round Robin (RR) scheduler execution with Quantum = 3
 ![7](ImagensSimulador/7.png)
 
-### 8️⃣ Tempo e alocação finais
+### 8️⃣ Final execution time and memory allocation
 ![8](ImagensSimulador/8.png)
 
 ---
 
-## Observações
+## Technologies Used
 
-- Este simulador é **educacional** e serve para demonstrar conceitos de escalonamento de processos e gerenciamento de memória de forma **visual e interativa**.  
-- Não há processamento real de I/O ou execução de programas; todos os cálculos e atualizações são simulados internamente.  
-- A interface WPF permite testar diferentes cenários, visualizar saídas e interagir com os processos de maneira prática.
+- **Language:** C#
+- **UI Framework:** WPF (.NET)
+- **Architecture:** Modular multi-project structure (Class Library + WPF)
 
 ---
 
-## Como executar
-1. Clone este repositório:
+## Notes
 
-```bash
-git clone https://github.com/CarolineGrizante/SistemaOperacional.git
+- This simulator is **educational** and demonstrates process scheduling and memory management concepts in a **visual and interactive** way.
+- There is no real I/O processing or program execution; all calculations and updates are simulated internally.
+- The WPF interface lets you test different scenarios, inspect outputs, and interact with processes practically.
+
 ---
+
+## How to Run the Project
+
+### Prerequisites
+- [.NET SDK](https://dotnet.microsoft.com/download) installed
+- [Visual Studio](https://visualstudio.microsoft.com/) (recommended for WPF applications on Windows)
+
+### Steps
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/CarolineGrizante/SistemaOperacional.git](https://github.com/CarolineGrizante/SistemaOperacional.git)
+   ```
+2. Navigate to the project folder:
+   ```bash
+   cd SistemaOperacional
+   ```
+3. Open the `.sln` file in **Visual Studio** and press `F5` to build and run the project.
+   *(Make sure `SimuladorInterface` is set as the Startup Project in Solution Explorer.)*
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
