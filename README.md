@@ -7,9 +7,8 @@
 <p align="center">
   <a href="README.pt-BR.md">🇧🇷 Read in Portuguese</a>
 </p>
-<p align="center">
-  <a ⚠️ **Important:** This simulator **does not involve real data input/output (I/O)** and is strictly for educational purposes, simulating process execution and memory allocation. </a>
-</p>
+
+⚠️ **Important:** This simulator **does not involve real data input/output (I/O)** and is strictly for educational purposes, simulating process execution and memory allocation.
 
 ---
 
